@@ -1,7 +1,8 @@
+# EARLY SCHOOL DAYS PROJECT 🔥
 # Hostel-Management-System-Python-and-MySQL-
 A small project i built during my school days when i started learning python . i have managed to use MySQL for the database connectivity along side python.
 
-These are the screenshots for proof of work.
+These are the screenshots for proof of work:
 
 <img width="648" height="123" alt="Screenshot 2026-08-03 at 12 45 34 AM" src="https://github.com/user-attachments/assets/36c44f69-2ff4-4256-9b78-3fdf73c2f7fb" />
 
