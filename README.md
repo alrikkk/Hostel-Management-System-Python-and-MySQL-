@@ -1,4 +1,4 @@
-# EARLY SCHOOL DAYS PROJECT 🔥
+# EARLY SCHOOL DAYS PROJECT 🔥 (2023) - lost my old github acc 
 # Hostel-Management-System-Python-and-MySQL-
 A small project i built during my school days when i started learning python . i have managed to use MySQL for the database connectivity along side python.
 
