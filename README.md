@@ -19,6 +19,20 @@ These are the screenshots for proof of work:
 <img width="463" height="210" alt="Screenshot 2026-08-03 at 12 46 30 AM" src="https://github.com/user-attachments/assets/42d671c4-6325-4552-bb1b-b1d5b51dbdd7" />
 
 
+# Big Note
+
 All this was done on a school computer and a laptop it went back and forth on a personal laptop then back to the school PC at its final days, learned basics of python, SQL and applied them here by building this project.
-The software used was Anaconda Navigator and Spyder IDE for the development of this project.
+OS : Windows 11, 16Gb Ram
+The software used was Anaconda Navigator and Spyder IDE for the development of this project as i was not allowed to use VSCode on school computers. (used Vscode in the laptop tho) 
+
+# Project Cycle (2023):
+1. Planning and architecture was made before starting.
+2. The environment was set up.
+3. The code was written (at first a ton of bugs were there but eventually i caught up)
+4. Tested with SQL
+5. Had to modify the program to work on the school's Computer, did that and voila it was done.
+
+*sounds so easy but was not, but i did learn a lot of new stuff back then from this project*
+
+
 Built back in 2023.
