@@ -18,6 +18,8 @@ These are the screenshots for proof of work:
 
 <img width="463" height="210" alt="Screenshot 2026-08-03 at 12 46 30 AM" src="https://github.com/user-attachments/assets/42d671c4-6325-4552-bb1b-b1d5b51dbdd7" />
 
+In the images the terminal with the black background is SQL running in terminal itself, the other is spyder's terminal.
+
 
 # Big Note
 
