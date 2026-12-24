@@ -24,7 +24,11 @@ In the images the terminal with the black background is SQL running in terminal 
 # Big Note
 
 All this was done on a school computer and a laptop, it went back and forth on a personal laptop then back to the school PC during its final days of completion. learned basics of python, SQL and applied them here by building this project.
-OS : Windows 11, 16Gb Ram
+
+
+OS : Windows 11, 16Gb RAM
+
+
 The software used was Anaconda Navigator and Spyder IDE for the development of this project as i was not allowed to use VSCode on school computers. (used Vscode in the laptop tho) 
 
 # Project Cycle (2023):
