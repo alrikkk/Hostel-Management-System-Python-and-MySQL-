@@ -1,6 +1,6 @@
 import mysql.connector as mc
 
-# Establish connection
+# Establishing connection with the db
 con = mc.connect(host='localhost', user='root', password='KCS@TIGER', database='stdat')
 
 if con.is_connected():
@@ -8,16 +8,17 @@ if con.is_connected():
 else:
     print(" Connection failed!!")
 
-# Create cursor
+# Creating the cursor 
 cur = con.cursor()
 
-# Function to check if student exists
+# ---------------- STUDENT EXISTS?? ----------------
 def check_student(admno):
     query = "SELECT COUNT(*) FROM STUDENTS WHERE admno = {}".format(admno)
     cur.execute(query)
     count = cur.fetchone()[0]
     return count > 0
 
+#menuuuuu!!!
 while True:
     print("\n----- HOSTEL MANAGEMENT SYSTEM -----")
     print("1. Add a Student")
@@ -84,7 +85,7 @@ while True:
         if not check_student(admno):
             print("No student found!")
             continue
-            
+        #menu     
         print("\nWhat do you want to update?")
         print("1. Name")
         print("2. Class")
@@ -112,6 +113,10 @@ while True:
     else:
         print("Invalid choice! Please try again.")
 
-# Close connection
+# Close connection to db
 cur.close()
 con.close()
+
+
+""" quick note that this project was my very first project where i applied my knowledge to the industry and actually got to use developer tools 
+in this commit i am just clarifying what each code snippet does as before i did not define them in a proper and easy way to understand."""
