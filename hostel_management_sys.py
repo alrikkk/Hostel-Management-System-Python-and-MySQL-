@@ -118,5 +118,5 @@ cur.close()
 con.close()
 
 
-""" quick note that this project was my very first project where i applied my knowledge to the industry and actually got to use developer tools 
+""" quick note that this project was my very first project where i applied my knowledge to the developing stuff with code and actually got to use developer tools 
 in this commit i am just clarifying what each code snippet does as before i did not define them in a proper and easy way to understand."""
